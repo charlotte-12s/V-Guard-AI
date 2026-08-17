@@ -1,0 +1,23 @@
+V-Guard AI
+Copyright 2026 V-Guard AI Contributors
+
+This product includes software developed for on-device anti-fraud research
+and engineering demos. Third-party components retain their original licenses
+and copyrights. Notable upstream projects include:
+
+- MLC-LLM / Apache TVM — on-device LLM runtime and Android sample patterns
+  https://github.com/mlc-ai/mlc-llm
+- ncnn — high-performance neural network inference framework
+  https://github.com/Tencent/ncnn
+- opencv-mobile — mobile-oriented OpenCV distribution
+  https://github.com/nihui/opencv-mobile
+- PaddleOCR / PP-OCR — scene text detection and recognition models
+  https://github.com/PaddlePaddle/PaddleOCR
+
+Optional cloud inference may call third-party LLM APIs (for example Zhipu
+OpenAI-compatible endpoints). API credentials are supplied by the user and
+are not distributed with this repository.
+
+The package name `ai.mlc.mlcchat` reflects historical derivation from the
+MLC Android chat sample and does not imply official affiliation with the
+MLC project maintainers.

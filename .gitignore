@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.vscode/
+*.apk
+*.ap_
+*.dex
+
+# Native / ML bulky artifacts (download separately)
+app/src/main/cpp/ncnn-*/
+app/src/main/cpp/opencv-mobile-*/
+app/src/main/jniLibs/**/*.so
+app/src/main/assets/Qwen*/
+app/src/main/assets/*-MLC/
+app/.cxx/
+
+# OS / secrets
+.DS_Store
+Thumbs.db
+*.keystore
+*.jks
+.env
+**/secrets.*

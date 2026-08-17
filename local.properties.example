@@ -1,0 +1,7 @@
+## This file must *NOT* be committed (already in .gitignore).
+## Copy to local.properties and fill in values for local builds.
+
+# Windows example: sdk.dir=C\:\\Android\\Sdk
+# macOS/Linux example: sdk.dir=/Users/you/Library/Android/sdk
+sdk.dir=
+ZHIPU_API_KEY=
